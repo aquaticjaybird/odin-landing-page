@@ -2,6 +2,39 @@
     font-family: 'Roboto', sans-serif;
 }
 
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: #1f2937;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 20%;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: 700;
+    color: #f9faf8;
+    line-height: 56px;
+}
+
+.header-links {
+    margin: auto 0;
+}
+
 .header-links li {
     list-style-type: none;
+    display: inline;
+    margin-left: 16px;
+    
+}
+
+.header-links li a {
+    font-size: 18px;
+    color: #e5e7eb;
+    text-decoration: none;
 }
