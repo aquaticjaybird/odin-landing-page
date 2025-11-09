@@ -12,7 +12,7 @@ body {
 header {
     display: flex;
     justify-content: space-between;
-    margin: 0 20%;
+    margin: 0 15%;
 }
 
 .logo-text {
@@ -40,7 +40,7 @@ header {
 }
 
 .hero-container {
-    margin: 0 20%;
+    margin: 0 15%;
     display: flex;
     padding: 64px 0;
     gap: 32px;
