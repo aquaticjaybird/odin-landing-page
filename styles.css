@@ -38,3 +38,45 @@ header {
     color: #e5e7eb;
     text-decoration: none;
 }
+
+.hero-container {
+    margin: 0 20%;
+    display: flex;
+    padding: 64px 0;
+    gap: 32px;
+}
+
+.hero-container img {
+    max-width: 50%;
+    height: auto;
+    align-self: center;
+}
+
+.hero-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hero-text {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.hero-subtext {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.signup-button {
+    color: #f9faf8;
+    background-color: #3882f6;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 6px 0;
+    width: 128px;
+    border: none;
+    border-radius: 8px;
+}
