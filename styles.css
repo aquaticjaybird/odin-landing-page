@@ -86,7 +86,8 @@ header {
 }
 
 .info-bg {
-    background-color:#f9faf8
+    background-color:#f9faf8;
+    padding-bottom: 128px;
 }
 
 .info-title {
