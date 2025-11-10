@@ -11,7 +11,8 @@ body {
 
 header,
 .hero-container,
-.info-container {
+.info-container,
+.quote-container {
     margin: 0 15%;
 }
 
@@ -126,4 +127,29 @@ header {
     font-size: 18px;
     text-align: center;
     width: 175px;
+}
+
+.quote-bg {
+    background-color: #e5e7eb;
+    padding: 128px 0;
+}
+
+.quote-container {
+    display: flex;
+    flex-direction: column;
+    padding: 0 72px;
+}
+
+.quote {
+    color: #1f2937;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 300;
+}
+
+.quote-citation {
+    align-self: flex-end;
+    color: #1f2937;
+    font-size: 24px;
+    font-weight: 700;
 }
