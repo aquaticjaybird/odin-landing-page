@@ -12,7 +12,8 @@ body {
 header,
 .hero-container,
 .info-container,
-.quote-container {
+.quote-container,
+.cta-container {
     margin: 0 15%;
 }
 
@@ -152,4 +153,39 @@ header {
     color: #1f2937;
     font-size: 24px;
     font-weight: 700;
+}
+
+.cta-bg {
+    background-color: #f9faf8;
+    padding: 128px 0;
+}
+
+.cta-container {
+    background-color: #3882f6;
+    border-radius: 8px;
+    padding: 32px 64px;
+}
+
+.cta-header,
+.cta-signup {
+    color: #f9faf8;
+}
+
+.cta-header {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.cta-text {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.cta-signup {
+    font-size: 18px;
+    font-weight: 700;
+    background-color: #3882f6;
+    border: 2px solid #f9faf8;
+    border-radius: 8px;
+    padding: 4px 32px;
 }
