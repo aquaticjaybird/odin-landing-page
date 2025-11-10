@@ -47,7 +47,7 @@ header {
 
 .hero-container {
     display: flex;
-    padding: 64px 0;
+    padding: 100px 0;
     gap: 32px;
 }
 
