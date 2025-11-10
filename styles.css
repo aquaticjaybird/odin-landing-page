@@ -195,3 +195,11 @@ header {
     height: fit-content;
     padding: 6px 32px;
 }
+
+footer {
+    width: fit-content;
+    color: #f9faf8;
+    font-size: 18px;
+    margin: 0 auto;
+    padding: 36px 0;
+}
