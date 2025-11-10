@@ -106,7 +106,7 @@ header {
     display: flex;
     justify-content: space-between;
     gap: 16px;
-    flex-wrap: wrap;
+    padding: 0 72px;
 }
 
 .image-container {
@@ -128,7 +128,7 @@ header {
     color: #88898b;
     font-size: 18px;
     text-align: center;
-    width: 175px;
+    width: 75%;
 }
 
 .quote-bg {
