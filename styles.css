@@ -164,6 +164,9 @@ header {
     background-color: #3882f6;
     border-radius: 8px;
     padding: 32px 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .cta-header,
@@ -187,5 +190,7 @@ header {
     background-color: #3882f6;
     border: 2px solid #f9faf8;
     border-radius: 8px;
-    padding: 4px 32px;
+    width: fit-content;
+    height: fit-content;
+    padding: 6px 32px;
 }
